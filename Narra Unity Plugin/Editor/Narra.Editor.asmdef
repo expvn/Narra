@@ -1,0 +1,19 @@
+{
+    "name": "Narra.Editor",
+    "rootNamespace": "Narra.Editor",
+    "references": [
+        "GUID:YOUR_RUNTIME_GUID_HERE",
+        "Narra.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

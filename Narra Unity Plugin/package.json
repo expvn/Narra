@@ -1,0 +1,26 @@
+{
+    "name": "com.narra.dialogue",
+    "version": "1.0.0",
+    "displayName": "Narra Dialogue",
+    "description": "A simple dialogue module for Unity that executes Narra JSON exports. Drag-and-drop onto NPCs, no coding required.",
+    "unity": "2019.4",
+    "documentationUrl": "",
+    "keywords": [
+        "dialogue",
+        "narra",
+        "conversation",
+        "npc",
+        "dialog"
+    ],
+    "author": {
+        "name": "Narra",
+        "url": ""
+    },
+    "samples": [
+        {
+            "displayName": "Sample Dialogue",
+            "description": "Example dialogue JSON from Narra",
+            "path": "Samples~/SampleDialogue"
+        }
+    ]
+}
